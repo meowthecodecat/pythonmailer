@@ -1,0 +1,51 @@
+# Fichiers sensibles - NE PAS COMMITER
+.env
+*.csv
+sent_emails.csv
+suppress.csv
+contacts.csv
+contacts.xlsx
+contacts.xls
+
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary files
+*.tmp
+*.temp
